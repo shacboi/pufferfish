@@ -1,0 +1,5 @@
+PUFF & DRIFT — v0.1 prototype
+Extract the ZIP, then double-click index.html in Chrome or Edge. Internet is required to load Three.js 0.160.0 from jsDelivr. No npm installation necessary. If blocked, try another connection or browser. WebGL hardware acceleration is required.
+Controls: WASD or arrows, Space rise, Ctrl dive, Shift boost, drag mouse orbit, F puff, E feed, C camera, H HUD, P photo, Esc pause. Peaceful mode is default. Adventure mode has curious sharks and puff energy. No violence or game over. Touch buttons are experimental.
+Original procedural models, concept artwork generated for this project. Aquarium is a fictional habitat inspired by Singapore Oceanarium, not an exact replica. Three.js is MIT licensed. No affiliation. The original reference photograph is not redistributed.
+Prototype limitations: simplified fish geometry and school paths rather than full flocking simulation; basic collision boundaries, not rock collision; settings and discoveries reset on reload; no full accessibility or performance testing. No third-party audio assets. Runtime not verified because the build environment cannot fetch the Three.js CDN.
