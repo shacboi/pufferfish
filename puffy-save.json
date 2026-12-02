@@ -1,0 +1,61 @@
+{
+  "ids": [
+    6,
+    7,
+    18,
+    8,
+    2,
+    27,
+    17,
+    4,
+    5,
+    25,
+    22,
+    0,
+    1,
+    14,
+    28,
+    12,
+    9,
+    11,
+    24,
+    19,
+    20,
+    26,
+    21,
+    16,
+    13,
+    10,
+    29,
+    23,
+    15,
+    3
+  ],
+  "places": [
+    "Little Lost Ship",
+    "Moonbeam Cave",
+    "Bubble Grotto",
+    "Sunken Star"
+  ],
+  "animals": [
+    "Sardine",
+    "Stingray",
+    "Sea turtle",
+    "Crab",
+    "Moray eel",
+    "Clownfish",
+    "Seahorse",
+    "Octopus",
+    "Shark",
+    "Jellyfish"
+  ],
+  "rings": [
+    0,
+    1,
+    3,
+    2,
+    4,
+    5
+  ],
+  "look": 0
+}
